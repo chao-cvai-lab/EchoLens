@@ -1,0 +1,160 @@
+# EchoLens ontology: single source of truth for views, class names and merge maps.
+bmode_views:
+- A2C
+- A3C
+- A4C
+- PLAX
+- PSAX-AV
+- PSAX-Apex
+- PSAX-MV
+- PSAX-Mid-Level
+- Subcostal-4C
+- Subcostal-Aorta
+- Subcostal-IVC
+doppler_views:
+- TDI-TV-Lateral
+- TDI-MV-Medial
+- TDI-MV-Lateral
+- PW-MV-Inflow
+- PW-LVOT
+- PW-Abdominal-Aorta-Flow
+- CW-Tricuspid-Regurgitant-Flow
+- CW-Pulmonary-Forward-Flow
+- CW-Mitral-Regurgitant-Flow
+- CW-Aortic-Outflow
+bmode_classes:
+- A2C_Mitral Valve
+- A2C_LA
+- A2C_LV Inferior Wall
+- A2C_LV Anterior Wall
+- A2C_LV
+- A3C_LA
+- A3C_LV
+- A3C_LV Apex
+- A3C_LVOT
+- A3C_Aortic Valve
+- A3C_Aortic Root
+- A3C_Mitral Valve
+- A4C_LA
+- A4C_RA
+- A4C_IVS
+- A4C_RV Free Wall
+- A4C_LV Apex
+- A4C_LV
+- A4C_LV Lateral Wall
+- A4C_RV
+- A4C_IAS
+- A4C_Mitral Valve
+- A4C_Tricuspid Valve
+- PLAX_Aortic Valve
+- PLAX_LA
+- PLAX_Inferolateral Wall
+- PLAX_IVS
+- PLAX_Aortic Root
+- PLAX_LV
+- PLAX_RV
+- PLAX_LVOT
+- PLAX_Mitral Valve
+- PSAX-AV_LA
+- PSAX-AV_RA
+- PSAX-AV_Pulmonary Valve
+- PSAX-AV_RV Free Wall
+- PSAX-AV_Aortic Root
+- PSAX-AV_RVOT
+- PSAX-AV_IAS
+- PSAX-AV_TV
+- PSAX-Apex_Apex
+- PSAX-MV_LV
+- PSAX-MV_Mitral Valve
+- PSAX-Mid-Level_LV
+- Subcostal-4C_LA
+- Subcostal-4C_RA
+- Subcostal-4C_IVS
+- Subcostal-4C_LV
+- Subcostal-4C_RV
+- Subcostal-4C_IAS
+- Subcostal-4C_Mitral Valve
+- Subcostal-4C_Tricuspid Valve
+- Subcostal-Aorta_Abdominal Aorta
+- Subcostal-IVC_IVC
+bmode_structure_of_class:
+  A2C_Mitral Valve: MV
+  A2C_LA: LA
+  A2C_LV Inferior Wall: LV Inferior Wall
+  A2C_LV Anterior Wall: LV Anterior Wall
+  A2C_LV: LV
+  A3C_LA: LA
+  A3C_LV: LV
+  A3C_LV Apex: LV Apex
+  A3C_LVOT: LVOT
+  A3C_Aortic Valve: Aortic Valve
+  A3C_Aortic Root: Aortic Root
+  A3C_Mitral Valve: MV
+  A4C_LA: LA
+  A4C_RA: RA
+  A4C_IVS: IVS
+  A4C_RV Free Wall: RV Free Wall
+  A4C_LV Apex: LV Apex
+  A4C_LV: LV
+  A4C_LV Lateral Wall: LV Lateral Wall
+  A4C_RV: RV
+  A4C_IAS: IAS
+  A4C_Mitral Valve: MV
+  A4C_Tricuspid Valve: TV
+  PLAX_Aortic Valve: Aortic Valve
+  PLAX_LA: LA
+  PLAX_Inferolateral Wall: Inferolateral Wall
+  PLAX_IVS: IVS
+  PLAX_Aortic Root: Aortic Root
+  PLAX_LV: LV
+  PLAX_RV: RV
+  PLAX_LVOT: LVOT
+  PLAX_Mitral Valve: MV
+  PSAX-AV_LA: LA
+  PSAX-AV_RA: RA
+  PSAX-AV_Pulmonary Valve: PV
+  PSAX-AV_RV Free Wall: RV Free Wall
+  PSAX-AV_Aortic Root: Aortic Root
+  PSAX-AV_RVOT: RVOT
+  PSAX-AV_IAS: IAS
+  PSAX-AV_TV: TV
+  PSAX-Apex_Apex: LV Apex
+  PSAX-MV_LV: LV
+  PSAX-MV_Mitral Valve: MV
+  PSAX-Mid-Level_LV: LV
+  Subcostal-4C_LA: LA
+  Subcostal-4C_RA: RA
+  Subcostal-4C_IVS: IVS
+  Subcostal-4C_LV: LV
+  Subcostal-4C_RV: RV
+  Subcostal-4C_IAS: IAS
+  Subcostal-4C_Mitral Valve: MV
+  Subcostal-4C_Tricuspid Valve: TV
+  Subcostal-Aorta_Abdominal Aorta: Abdominal Aorta
+  Subcostal-IVC_IVC: IVC
+doppler_classes:
+- TDI-TV-Lateral_TDI TV Lateral
+- TDI-MV-Medial_TDI MV Medial
+- TDI-MV-Lateral_TDI MV Lateral
+- PW-MV-Inflow_PW MV Inflow
+- PW-LVOT_PW LVOT
+- PW-Abdominal-Aorta-Flow_PW Abdominal Aorta Flow
+- CW-Tricuspid-Regurgitant-Flow_CW Tricuspid Regurgitant Flow
+- CW-Pulmonary-Forward-Flow_CW Pulmonary Regurgitant Flow
+- CW-Pulmonary-Forward-Flow_CW Pulmonary Forward Flow
+- CW-Mitral-Regurgitant-Flow_CW Mitral Regurgitant Flow
+- CW-Aortic-Outflow_CW Aortic Regurgitant Flow
+- CW-Aortic-Outflow_CW Aortic Outflow
+doppler_merged_class_of_class:
+  TDI-TV-Lateral_TDI TV Lateral: TDI-TV-Lateral_TDI TV Lateral
+  TDI-MV-Medial_TDI MV Medial: TDI-MV_TDI MV
+  TDI-MV-Lateral_TDI MV Lateral: TDI-MV_TDI MV
+  PW-MV-Inflow_PW MV Inflow: PW-MV-Inflow_PW MV Inflow
+  PW-LVOT_PW LVOT: PW-LVOT_PW LVOT
+  PW-Abdominal-Aorta-Flow_PW Abdominal Aorta Flow: PW-Abdominal-Aorta-Flow_PW Abdominal Aorta Flow
+  CW-Tricuspid-Regurgitant-Flow_CW Tricuspid Regurgitant Flow: CW-Tricuspid-Regurgitant-Flow_CW Tricuspid Regurgitant Flow
+  CW-Pulmonary-Forward-Flow_CW Pulmonary Regurgitant Flow: CW-Pulmonary-Forward-Flow_CW Pulmonary Regurgitant Flow
+  CW-Pulmonary-Forward-Flow_CW Pulmonary Forward Flow: CW-Pulmonary-Forward-Flow_CW Pulmonary Forward Flow
+  CW-Mitral-Regurgitant-Flow_CW Mitral Regurgitant Flow: CW-Mitral-Regurgitant-Flow_CW Mitral Regurgitant Flow
+  CW-Aortic-Outflow_CW Aortic Regurgitant Flow: CW-Aortic-Outflow_CW Aortic Regurgitant Flow
+  CW-Aortic-Outflow_CW Aortic Outflow: CW-Aortic-Outflow_CW Aortic Outflow

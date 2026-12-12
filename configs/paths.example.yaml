@@ -1,0 +1,31 @@
+# Data and model locations read by the analysis scripts (echolens.paths). Copy to configs/paths.yaml and edit,
+# or point ECHOLENS_PATHS at another file. Nothing here is distributed with the repository.
+
+# ---- internal data (Mayo Clinic; protected health information, not shared)
+annotation_csv: /path/to/internal/master_annotations.csv                # one row per annotated box (MD.ai export, transformed)
+bmode_coco: /path/to/internal/bmode                                     # instances_{train,val,test}.json, dataset.yaml, images/, labels/
+doppler_coco: /path/to/internal/doppler
+
+# ---- raw EchoLens predictions (YOLO txt `class cx cy w h score`, threshold 0.0, top 300 per frame)
+bmode_test_pred: /path/to/predictions/bmode_test                        # inference on <bmode_coco>/images/test
+bmode_val_pred: /path/to/predictions/bmode_val
+doppler_test_pred: /path/to/predictions/doppler_test
+doppler_val_pred: /path/to/predictions/doppler_val
+
+# ---- CAMUS (public: https://www.creatis.insa-lyon.fr/Challenge/camus/)
+camus_images: /path/to/camus/preprocessed                             # 200 test frames letterboxed to 640 (echolens camus-letterbox)
+camus_GT_boxes: /path/to/camus/camus_box_coco_640.json                  # manual CAMUS ground truth boxes
+camus_pred: /path/to/camus/predictions                                  # EchoLens on camus_images, threshold 0.0
+
+# ---- MIMIC-IV-ECHO (credentialed PhysioNet access)
+mimic_root: /path/to/mimic-iv-echo                                      # out/video_index.parquet, cache/dicom/, cache/work/pull.duckdb
+mimic_bmode_reader1: /path/to/mimic_review/bmode/reader1.json           # review exports (JSON / CSV from the review pages)
+mimic_bmode_reader2: /path/to/mimic_review/bmode/reader2_export.csv
+mimic_doppler_pred: /path/to/mimic_review/doppler/echolens_result
+mimic_doppler_reader1: /path/to/mimic_review/doppler/reader1.json
+mimic_doppler_reader2: /path/to/mimic_review/doppler/reader2_frames.csv
+mimic_doppler_consensus: /path/to/mimic_review/doppler/consensus.json
+
+# ---- comparison models (Hugging Face snapshots)
+gdino_weights: /path/to/models/grounding-dino-base
+qwen_coord_check_weights: /path/to/models/Qwen2.5-VL-7B-Instruct

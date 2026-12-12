@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "echolens"
+version = "0.1.0"
+description = "EchoLens: preprocessing, post-processing (view assignment) and evaluation code for cardiac structure detection in echocardiography"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "numpy",
+    "pandas",
+    "PyYAML",
+    "opencv-python",
+    "Pillow",
+    "pydicom",
+    "faster-coco-eval",
+]
+
+[project.urls]
+Repository = "https://github.com/chao-cvai-lab/EchoLens"
+
+[project.optional-dependencies]
+# comparison models: Qwen2.5-VL-72B-Instruct, MedGemma-4B-it, Grounding DINO (base)
+vlm = ["torch", "transformers", "accelerate"]
+# MIMIC-IV-ECHO frame index and the subgroup analysis inputs
+external = ["duckdb", "pyarrow", "openpyxl"]
+
+[project.scripts]
+echolens = "echolens.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["echolens*"]
+
+[tool.setuptools.package-data]
+echolens = ["ontology.yaml", "vlm_comparison/prompts/*.md"]

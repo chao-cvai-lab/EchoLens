@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+
+# local configuration and outputs (never commit data or patient-derived outputs)
+configs/paths.yaml
+work/
+logs/
+raw/
+metrics/
+tables/
+mimic_bmode/
+mimic_doppler/
+sanity/
+
+# images, DICOMs, model weights
+*.dcm
+*.jpg
+*.jpeg
+*.png
+*.nii.gz
+*.pth
+*.pt
+*.safetensors
+
+.DS_Store
+
+# predictions, labels, reference boxes, review pages and exports
+*.txt
+*.csv
+*.json
+*.jsonl
+*.parquet
+*.html
+*.xlsx

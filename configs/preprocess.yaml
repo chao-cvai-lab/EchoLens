@@ -1,0 +1,29 @@
+# Settings of `echolens preprocess` (DICOM -> 640 x 640 frames + transformed boxes).
+# The values below are the ones used in the paper. Options are listed after each setting.
+# Replace the /path/to/... placeholders; no data are distributed with this repository.
+preprocess:
+  # ---- inputs and output
+  dicom_root: /path/to/internal/dicoms                # folder: <study>/<series>/<sop>.dcm
+  labels_dir: /path/to/internal/annotation_labels     # folder: <view>/<sop>[_<frame>].txt (class cx cy w h, relative to the DICOM frame)
+  frame_csv: /path/to/internal/annotated_frames.csv   # CSV with SOPInstanceUID, Frame_Number | null (no frame numbers)
+  out_dir: /path/to/preprocessed                      # folder to write: frames/ and labels/
+
+  # ---- B-mode and Doppler
+  size: 640                     # any integer > 0: side of the square output image, in pixels
+  remove_top_bar: true          # true | false: black out the information bar at the top of the frame
+  normalize: true               # true | false: also save each frame as an ImageNet-normalized .npy file
+  skip_existing: true           # true | false: skip clips whose output label file already exists
+  workers: 8                    # any integer >= 1: number of parallel processes
+
+  # ---- B-mode only
+  zoom: [0.0, 0.0]              # [x, y], each from 0.0 to below 0.5: fraction cropped from each side
+  blackout_edges: true          # true | false: black out the top 20% and right 20% of the output image
+  remove_text: true             # true | false: remove on-screen text in the upper 3/4 of the frame
+  remove_ecg: false             # true | false: remove the ECG trace in the lower 1/4 of the frame
+  remove_triangle_text: true    # true | false: remove static writing in the upper-left corner
+  triangle_iterations: 10       # any integer >= 1: strength of that removal (higher removes thicker text)
+
+  # ---- Doppler only
+  remove_top_corners: true      # true | false: black out the upper-left and upper-right corners
+  spare_right_frac: 0.10        # 0.0 to 0.25: fraction of the image width kept when blacking out each corner
+  letterbox: true               # true (resize and pad to size x size) | false (keep the original size)
